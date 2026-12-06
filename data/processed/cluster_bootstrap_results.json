@@ -1,0 +1,88 @@
+{
+  "n_bootstrap": 2000,
+  "champion_model": "RandomForest (n_estimators=300)",
+  "solvent_removal_stability": {
+    "task": "solvent_removal_stability",
+    "n_test_rows": 436,
+    "n_distinct_test_sources": 366,
+    "rows_per_source_mean": 1.19,
+    "point_accuracy": 0.7706422018348624,
+    "point_roc_auc": 0.8461284863403591,
+    "point_mcc": 0.5133848324512351,
+    "naive_row_level_bootstrap": {
+      "accuracy_95ci": [
+        0.7293577981651376,
+        0.8073394495412844
+      ],
+      "accuracy_ci_width": 0.078,
+      "roc_auc_95ci": [
+        0.8081179656570281,
+        0.8808015696271578
+      ],
+      "roc_auc_ci_width": 0.0727,
+      "mcc_95ci": [
+        0.4306903216103864,
+        0.5921793967240846
+      ],
+      "mcc_ci_width": 0.1615
+    },
+    "source_level_cluster_bootstrap": {
+      "accuracy_95ci": [
+        0.7252734877734878,
+        0.8107021325406004
+      ],
+      "accuracy_ci_width": 0.0854,
+      "roc_auc_95ci": [
+        0.8004624972109954,
+        0.8849061865317541
+      ],
+      "roc_auc_ci_width": 0.0844,
+      "mcc_95ci": [
+        0.41703316194350876,
+        0.5941775834654487
+      ],
+      "mcc_ci_width": 0.1771
+    },
+    "ci_width_inflation_factor_accuracy": 1.1,
+    "ci_width_inflation_factor_roc_auc": 1.16,
+    "ci_width_inflation_factor_mcc": 1.1
+  },
+  "thermal_decomposition_temperature": {
+    "task": "thermal_decomposition_temperature",
+    "n_test_rows": 626,
+    "n_test_rows_missing_doi_excluded": 0,
+    "n_distinct_test_sources": 532,
+    "rows_per_source_mean": 1.18,
+    "point_MAE": 41.56372779344674,
+    "point_RMSE": 59.23686988120484,
+    "point_SMAPE": 12.111387893191537,
+    "point_MSLE": 0.03448163103314713,
+    "point_MASE": 0.5940011001766967,
+    "naive_row_level_bootstrap": {
+      "MAE_95ci": [
+        38.31301587600514,
+        45.01301255170367
+      ],
+      "MAE_ci_width": 6.7,
+      "RMSE_95ci": [
+        54.25376725888142,
+        64.43390372616656
+      ],
+      "RMSE_ci_width": 10.18
+    },
+    "source_level_cluster_bootstrap": {
+      "MAE_95ci": [
+        37.98273570978881,
+        45.389411683144544
+      ],
+      "MAE_ci_width": 7.407,
+      "RMSE_95ci": [
+        53.68188517203516,
+        65.0841244790038
+      ],
+      "RMSE_ci_width": 11.402
+    },
+    "ci_width_inflation_factor_MAE": 1.11,
+    "ci_width_inflation_factor_RMSE": 1.12
+  }
+}

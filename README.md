@@ -1,0 +1,55 @@
+# Cross-condition transfer and statistical robustness of ML models for MOF stability
+
+Scripts used to harmonize three public metal-organic framework (MOF)
+stability datasets, benchmark multiple model families against their
+published single-model baselines, test cross-condition transfer, and
+quantify extrapolation failure to an unseen metal.
+
+See `data/sources.md` for exactly where to obtain the raw input data (not
+redistributed here) and how to lay it out under `data/raw/`.
+
+## Pipeline order
+
+1. `01_harmonize_datasets.py` -- normalizes MOF structural identifiers
+   across the three raw sources and builds the master join table
+   (`data/processed/master_join_table.csv`) with per-task overlap counts.
+2. `02_build_unified_features.py` -- builds the unified 145-feature table
+   across all sources (`data/processed/unified_feature_table.csv`) and the
+   pairwise/triple overlap-extraction tables used for cross-condition
+   transfer testing.
+3. `03_baseline_benchmark.py` -- trains thirteen classifier families and
+   fourteen regressor families per task, using each task's published
+   train/test partition where one exists, and reports the full metric
+   battery (accuracy, balanced accuracy, ROC-AUC, F1, precision, recall,
+   specificity, MCC for classification; MAE, RMSE, median absolute error,
+   MAPE, SMAPE, MSLE, MASE, max error, R^2 for regression).
+4. `04_cluster_bootstrap.py` -- source-level (literature-DOI) cluster
+   bootstrap vs. a naive row-level bootstrap, on the two tasks with real
+   source provenance (solvent-removal, thermal decomposition).
+5. `05_cross_condition_transfer.py` -- tests whether a MOF's measured
+   stability under one condition predicts its stability under another, on
+   the real structural overlap between datasets, both at the label level
+   and via a model-based transfer score compared against a single cheap
+   geometric-feature baseline.
+6. `06_sensitivity_analysis.py` -- permutation-importance feature
+   sensitivity across three model families, and a RandomForest
+   hyperparameter sweep, per task.
+7. `07_leave_one_metal_out.py` -- extrapolation test holding out one metal
+   at a time, with metal identity derived exactly from the metal-center
+   nuclear-charge descriptor (not approximated).
+8. `08_generate_figures.py` -- produces every figure in the manuscript and
+   its Supporting Information from the processed result files above.
+
+## Data
+
+`data/processed/` contains this pipeline's own output (the harmonized
+feature table, overlap tables, and every benchmark/bootstrap/transfer/
+sensitivity/extrapolation result file), already included here so figures
+can be regenerated without rerunning the full pipeline. `data/sources.md`
+documents the raw third-party inputs needed to rerun steps 1-7 from
+scratch.
+
+## Requirements
+
+Python 3.11; scikit-learn, xgboost, lightgbm, pandas, numpy, scipy,
+matplotlib.

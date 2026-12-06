@@ -1,0 +1,189 @@
+{
+  "label_level_correlation": {
+    "solvent_vs_thermal": {
+      "n_overlap": 1163,
+      "n_group0": 389,
+      "n_group1": 774,
+      "mean_group0": 360.0392173285347,
+      "mean_group1": 359.9111644220931,
+      "welch_t": -0.02378337316823301,
+      "welch_p": 0.9810318053887507,
+      "point_biserial_r": -0.0007106985249386657,
+      "point_biserial_p": 0.9806845114667775
+    },
+    "solvent_vs_water_label": {
+      "n_group0": 42,
+      "n_group1": 83,
+      "mean_group0": 2.357142857142857,
+      "mean_group1": 2.602409638554217,
+      "welch_t": 1.6670412161111323,
+      "welch_p": 0.09908656122004508,
+      "point_biserial_r": 0.14554082287073328,
+      "point_biserial_p": 0.10534318303349613,
+      "n_overlap": 125
+    },
+    "solvent_vs_acid_label": {
+      "n": 125,
+      "chi2": 2.3265081252022966,
+      "p": 0.12718690012679498,
+      "phi_coefficient": 0.1364260422412758,
+      "contingency_table": {
+        "0": {
+          "0": 42,
+          "1": 76
+        },
+        "1": {
+          "0": 0,
+          "1": 7
+        }
+      },
+      "n_overlap": 125
+    },
+    "solvent_vs_base_label": {
+      "n": 125,
+      "chi2": 1.246442048984114,
+      "p": 0.26423311622239093,
+      "phi_coefficient": 0.09985758054285569,
+      "contingency_table": {
+        "0": {
+          "0": 41,
+          "1": 75
+        },
+        "1": {
+          "0": 1,
+          "1": 8
+        }
+      },
+      "n_overlap": 125
+    },
+    "solvent_vs_boiling_label": {
+      "n": 125,
+      "chi2": 0.030254948364888158,
+      "p": 0.8619130121845455,
+      "phi_coefficient": 0.015557621505844178,
+      "contingency_table": {
+        "0": {
+          "0": 41,
+          "1": 79
+        },
+        "1": {
+          "0": 1,
+          "1": 4
+        }
+      },
+      "n_overlap": 125
+    },
+    "thermal_vs_water_label": {
+      "n": 239,
+      "spearman_rho": -0.04684827630587543,
+      "spearman_p": 0.47099836986536736,
+      "n_overlap": 239
+    },
+    "thermal_vs_acid_label": {
+      "n_group0": 229,
+      "n_group1": 10,
+      "mean_group0": 368.143348619214,
+      "mean_group1": 371.35844905,
+      "welch_t": 0.14689972985349184,
+      "welch_p": 0.8860785405945525,
+      "point_biserial_r": 0.00801543568640238,
+      "point_biserial_p": 0.9018949202680432,
+      "n_overlap": 239
+    },
+    "thermal_vs_base_label": {
+      "n_group0": 228,
+      "n_group1": 11,
+      "mean_group0": 368.4378023807018,
+      "mean_group1": 364.9629437727273,
+      "welch_t": -0.15151936576960254,
+      "welch_p": 0.8822638859191189,
+      "point_biserial_r": -0.009066000797700532,
+      "point_biserial_p": 0.889114296597545,
+      "n_overlap": 239
+    },
+    "thermal_vs_boiling_label": {
+      "n_group0": 231,
+      "n_group1": 8,
+      "mean_group0": 367.0399442670995,
+      "mean_group1": 404.023024825,
+      "welch_t": 1.1520921057300302,
+      "welch_p": 0.28517420678213035,
+      "point_biserial_r": 0.08282642489619167,
+      "point_biserial_p": 0.20197469294283094,
+      "n_overlap": 239
+    },
+    "triple_overlap_n92": {
+      "n": 92,
+      "solvent_vs_thermal": {
+        "n_group0": 26,
+        "n_group1": 66,
+        "mean_group0": 358.46925476923076,
+        "mean_group1": 371.909388510606,
+        "welch_t": 0.642835423607088,
+        "welch_p": 0.5234772230835544,
+        "point_biserial_r": 0.0670317807747723,
+        "point_biserial_p": 0.5255131300931369
+      },
+      "solvent_vs_water": {
+        "n_group0": 26,
+        "n_group1": 66,
+        "mean_group0": 2.4615384615384617,
+        "mean_group1": 2.6515151515151514,
+        "welch_t": 1.0311029831219896,
+        "welch_p": 0.30825727847890916,
+        "point_biserial_r": 0.11152902233200998,
+        "point_biserial_p": 0.28986000942470425
+      },
+      "thermal_vs_water": {
+        "n": 92,
+        "spearman_rho": -0.2943241394311079,
+        "spearman_p": 0.0044018859125081865
+      },
+      "caveat": "n=92 -- same small-n honesty standard as paper 19's GaN result; treat as suggestive only"
+    }
+  },
+  "model_based_transfer": {
+    "solvent_model_transfer_to_acid_label": {
+      "n": 125,
+      "transfer_score_roc_auc": 0.7439467312348668,
+      "cheap_baseline_Di_only_roc_auc": 0.7978208232445521,
+      "transfer_beats_cheap_baseline": false
+    },
+    "solvent_model_transfer_to_base_label": {
+      "n": 125,
+      "transfer_score_roc_auc": 0.6240421455938697,
+      "cheap_baseline_Di_only_roc_auc": 0.7385057471264368,
+      "transfer_beats_cheap_baseline": false
+    },
+    "solvent_model_transfer_to_boiling_label": {
+      "n": 125,
+      "transfer_score_roc_auc": 0.6408333333333335,
+      "cheap_baseline_Di_only_roc_auc": 0.6133333333333333,
+      "transfer_beats_cheap_baseline": true
+    },
+    "solvent_model_transfer_to_water_label": {
+      "n": 125,
+      "transfer_score_spearman_rho": -0.0096679748947854,
+      "transfer_score_spearman_p": 0.9147827747119452,
+      "cheap_baseline_Di_only_spearman_rho": 0.07400513554645398,
+      "cheap_baseline_Di_only_spearman_p": 0.41209311871245635
+    },
+    "thermal_model_transfer_to_acid_label": {
+      "n": 239,
+      "predicted_Tdecomp_roc_auc": 0.47117903930131005
+    },
+    "thermal_model_transfer_to_base_label": {
+      "n": 239,
+      "predicted_Tdecomp_roc_auc": 0.46650717703349287
+    },
+    "thermal_model_transfer_to_boiling_label": {
+      "n": 239,
+      "predicted_Tdecomp_roc_auc": 0.6314935064935066
+    },
+    "thermal_model_transfer_to_water_label": {
+      "n": 239,
+      "predicted_Tdecomp_spearman_rho": -0.05056492646858954,
+      "predicted_Tdecomp_spearman_p": 0.43650159352361767
+    }
+  }
+}

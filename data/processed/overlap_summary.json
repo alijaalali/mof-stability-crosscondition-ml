@@ -1,0 +1,10 @@
+{
+  "total_unique_MOF_identifiers": 4968,
+  "n_solvent_labeled": 2179,
+  "n_thermal_labeled": 3132,
+  "n_water_acid_labeled": 1092,
+  "overlap_solvent_AND_thermal": 1163,
+  "overlap_solvent_AND_water_acid": 125,
+  "overlap_thermal_AND_water_acid": 239,
+  "overlap_all_three": 92
+}

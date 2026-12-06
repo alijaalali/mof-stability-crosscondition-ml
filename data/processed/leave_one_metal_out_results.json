@@ -1,0 +1,980 @@
+{
+  "solvent_removal_stability": {
+    "task": "solvent_removal_stability",
+    "metal_fold_sizes": {
+      "Co": 165,
+      "Mn": 155,
+      "La": 33,
+      "Ce": 26,
+      "Nd": 28,
+      "Eu": 45,
+      "Gd": 25,
+      "Cu": 242,
+      "Tb": 43,
+      "Zn": 344,
+      "Cd": 178,
+      "Ni": 100,
+      "Ag": 120,
+      "V": 36,
+      "Fe": 58,
+      "In": 55,
+      "Mg": 47,
+      "Al": 30,
+      "Dy": 32,
+      "Er": 26,
+      "Y": 29
+    },
+    "per_metal_held_out_performance": {
+      "Ag": {
+        "n_test": 120,
+        "accuracy": 0.225,
+        "roc_auc": 0.6587017124651533,
+        "f1": 0.3111111111111111,
+        "precision": 0.19444444444444445,
+        "recall_sensitivity": 0.7777777777777778,
+        "specificity": 0.06451612903225806,
+        "matthews_corrcoef": -0.21951759136605822
+      },
+      "Al": {
+        "n_test": 30,
+        "accuracy": 0.7666666666666667,
+        "roc_auc": 0.7670807453416149,
+        "f1": 0.8571428571428571,
+        "precision": 0.8076923076923077,
+        "recall_sensitivity": 0.9130434782608695,
+        "specificity": 0.2857142857142857,
+        "matthews_corrcoef": 0.24729786709407453
+      },
+      "Cd": {
+        "n_test": 178,
+        "accuracy": 0.6067415730337079,
+        "roc_auc": 0.6356164383561644,
+        "f1": 0.7008547008547008,
+        "precision": 0.6356589147286822,
+        "recall_sensitivity": 0.780952380952381,
+        "specificity": 0.3561643835616438,
+        "matthews_corrcoef": 0.15099193170497557
+      },
+      "Ce": {
+        "n_test": 26,
+        "accuracy": 0.9615384615384616,
+        "roc_auc": 1.0,
+        "f1": 0.972972972972973,
+        "precision": 1.0,
+        "recall_sensitivity": 0.9473684210526315,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.910465468000326
+      },
+      "Co": {
+        "n_test": 165,
+        "accuracy": 0.7272727272727273,
+        "roc_auc": 0.6684819605173588,
+        "f1": 0.8178137651821862,
+        "precision": 0.753731343283582,
+        "recall_sensitivity": 0.8938053097345132,
+        "specificity": 0.36538461538461536,
+        "matthews_corrcoef": 0.30826609691714374
+      },
+      "Cu": {
+        "n_test": 242,
+        "accuracy": 0.6487603305785123,
+        "roc_auc": 0.6086392287727105,
+        "f1": 0.7605633802816901,
+        "precision": 0.675,
+        "recall_sensitivity": 0.8709677419354839,
+        "specificity": 0.25287356321839083,
+        "matthews_corrcoef": 0.15691026386311302
+      },
+      "Dy": {
+        "n_test": 32,
+        "accuracy": 0.84375,
+        "roc_auc": 0.9863636363636364,
+        "f1": 0.8979591836734694,
+        "precision": 0.8148148148148148,
+        "recall_sensitivity": 1.0,
+        "specificity": 0.5,
+        "matthews_corrcoef": 0.6382847385042254
+      },
+      "Er": {
+        "n_test": 26,
+        "accuracy": 0.9230769230769231,
+        "roc_auc": 0.9791666666666666,
+        "f1": 0.9411764705882353,
+        "precision": 1.0,
+        "recall_sensitivity": 0.8888888888888888,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.8432740427115678
+      },
+      "Eu": {
+        "n_test": 45,
+        "accuracy": 0.8222222222222222,
+        "roc_auc": 0.9128151260504201,
+        "f1": 0.8666666666666667,
+        "precision": 0.8125,
+        "recall_sensitivity": 0.9285714285714286,
+        "specificity": 0.6470588235294118,
+        "matthews_corrcoef": 0.6157443296602304
+      },
+      "Fe": {
+        "n_test": 58,
+        "accuracy": 0.5517241379310345,
+        "roc_auc": 0.5974264705882353,
+        "f1": 0.6176470588235294,
+        "precision": 0.6176470588235294,
+        "recall_sensitivity": 0.6176470588235294,
+        "specificity": 0.4583333333333333,
+        "matthews_corrcoef": 0.07598039215686274
+      },
+      "Gd": {
+        "n_test": 25,
+        "accuracy": 0.88,
+        "roc_auc": 1.0,
+        "f1": 0.896551724137931,
+        "precision": 0.8125,
+        "recall_sensitivity": 1.0,
+        "specificity": 0.75,
+        "matthews_corrcoef": 0.7806247497997998
+      },
+      "In": {
+        "n_test": 55,
+        "accuracy": 0.5636363636363636,
+        "roc_auc": 0.7552910052910052,
+        "f1": 0.6756756756756757,
+        "precision": 0.5319148936170213,
+        "recall_sensitivity": 0.9259259259259259,
+        "specificity": 0.21428571428571427,
+        "matthews_corrcoef": 0.1988158686678018
+      },
+      "La": {
+        "n_test": 33,
+        "accuracy": 0.8787878787878788,
+        "roc_auc": 0.9611111111111111,
+        "f1": 0.9,
+        "precision": 0.8181818181818182,
+        "recall_sensitivity": 1.0,
+        "specificity": 0.7333333333333333,
+        "matthews_corrcoef": 0.7745966692414834
+      },
+      "Mg": {
+        "n_test": 47,
+        "accuracy": 0.6808510638297872,
+        "roc_auc": 0.6857142857142857,
+        "f1": 0.7887323943661971,
+        "precision": 0.7777777777777778,
+        "recall_sensitivity": 0.8,
+        "specificity": 0.3333333333333333,
+        "matthews_corrcoef": 0.13731430681184992
+      },
+      "Mn": {
+        "n_test": 155,
+        "accuracy": 0.6258064516129033,
+        "roc_auc": 0.7201804209822921,
+        "f1": 0.7238095238095238,
+        "precision": 0.59375,
+        "recall_sensitivity": 0.926829268292683,
+        "specificity": 0.2876712328767123,
+        "matthews_corrcoef": 0.2822992995593242
+      },
+      "Nd": {
+        "n_test": 28,
+        "accuracy": 0.9642857142857143,
+        "roc_auc": 0.9652173913043479,
+        "f1": 0.9787234042553191,
+        "precision": 0.9583333333333334,
+        "recall_sensitivity": 1.0,
+        "specificity": 0.8,
+        "matthews_corrcoef": 0.8755950357709131
+      },
+      "Ni": {
+        "n_test": 100,
+        "accuracy": 0.64,
+        "roc_auc": 0.6642614601018675,
+        "f1": 0.7464788732394366,
+        "precision": 0.6625,
+        "recall_sensitivity": 0.8548387096774194,
+        "specificity": 0.2894736842105263,
+        "matthews_corrcoef": 0.17511819922894495
+      },
+      "Tb": {
+        "n_test": 43,
+        "accuracy": 0.813953488372093,
+        "roc_auc": 0.9178240740740741,
+        "f1": 0.8666666666666667,
+        "precision": 0.7878787878787878,
+        "recall_sensitivity": 0.9629629629629629,
+        "specificity": 0.5625,
+        "matthews_corrcoef": 0.6012111326631929
+      },
+      "V": {
+        "n_test": 36,
+        "accuracy": 0.4722222222222222,
+        "roc_auc": 0.5888888888888889,
+        "f1": 0.3448275862068966,
+        "precision": 0.35714285714285715,
+        "recall_sensitivity": 0.3333333333333333,
+        "specificity": 0.5714285714285714,
+        "matthews_corrcoef": -0.09631426606617743
+      },
+      "Y": {
+        "n_test": 29,
+        "accuracy": 0.6896551724137931,
+        "roc_auc": 0.7824675324675324,
+        "f1": 0.8,
+        "precision": 0.782608695652174,
+        "recall_sensitivity": 0.8181818181818182,
+        "specificity": 0.2857142857142857,
+        "matthews_corrcoef": 0.10975392972191635
+      },
+      "Zn": {
+        "n_test": 344,
+        "accuracy": 0.627906976744186,
+        "roc_auc": 0.5892413741985694,
+        "f1": 0.7344398340248963,
+        "precision": 0.6833976833976834,
+        "recall_sensitivity": 0.7937219730941704,
+        "specificity": 0.32231404958677684,
+        "matthews_corrcoef": 0.12846316154940662
+      },
+      "other_rare_metals": {
+        "n_test": 362,
+        "accuracy": 0.7320441988950276,
+        "roc_auc": 0.824203821656051,
+        "f1": 0.7886710239651417,
+        "precision": 0.7125984251968503,
+        "recall_sensitivity": 0.8829268292682927,
+        "specificity": 0.535031847133758,
+        "matthews_corrcoef": 0.4527217564181546
+      }
+    },
+    "pooled_leave_one_metal_out": {
+      "n_total": 2179,
+      "pooled_accuracy": 0.6585589720055071,
+      "pooled_matthews_corrcoef": 0.2604542545619308,
+      "pooled_roc_auc": 0.7326668519217594,
+      "pooled_f1": 0.7483085250338295,
+      "pooled_precision": 0.6662650602409639,
+      "pooled_recall_sensitivity": 0.8533950617283951,
+      "pooled_specificity": 0.3725934314835787
+    }
+  },
+  "thermal_decomposition_temperature": {
+    "task": "thermal_decomposition_temperature",
+    "metal_fold_sizes": {
+      "Cd": 285,
+      "Cu": 374,
+      "Zn": 512,
+      "Mn": 169,
+      "Dy": 43,
+      "Ba": 29,
+      "Fe": 58,
+      "Mg": 63,
+      "La": 64,
+      "Ag": 98,
+      "Ni": 144,
+      "Ca": 33,
+      "Co": 301,
+      "In": 55,
+      "Eu": 90,
+      "Gd": 55,
+      "Al": 29,
+      "Tb": 68,
+      "Ce": 43,
+      "Y": 36,
+      "V": 26,
+      "Er": 40,
+      "Sm": 42,
+      "Pr": 33,
+      "Nd": 38
+    },
+    "per_metal_held_out_performance": {
+      "Ag": {
+        "n_test": 98,
+        "MAE": 88.62630174501747,
+        "RMSE": 101.30436871894894,
+        "SMAPE": 27.837590307922984,
+        "MSLE": 0.1181768075899818,
+        "MASE": 1.2867945729497776
+      },
+      "Al": {
+        "n_test": 29,
+        "MAE": 89.83189196760037,
+        "RMSE": 108.03722730379357,
+        "SMAPE": 22.884217507200912,
+        "MSLE": 0.08030041573769921,
+        "MASE": 1.2979520326579614
+      },
+      "Ba": {
+        "n_test": 29,
+        "MAE": 52.22352349943,
+        "RMSE": 73.03853396901494,
+        "SMAPE": 12.526109262564198,
+        "MSLE": 0.028686786503064627,
+        "MASE": 0.7533946204696195
+      },
+      "Ca": {
+        "n_test": 33,
+        "MAE": 90.8470580491889,
+        "RMSE": 115.19998759429937,
+        "SMAPE": 23.33818946191487,
+        "MSLE": 0.12535117876956287,
+        "MASE": 1.321218229644462
+      },
+      "Cd": {
+        "n_test": 285,
+        "MAE": 42.76576340746833,
+        "RMSE": 56.12441950766133,
+        "SMAPE": 13.059830384852289,
+        "MSLE": 0.033258731475805395,
+        "MASE": 0.6001491064371699
+      },
+      "Ce": {
+        "n_test": 43,
+        "MAE": 70.76595381824714,
+        "RMSE": 93.56855545759701,
+        "SMAPE": 19.871541849656182,
+        "MSLE": 0.08318385559830516,
+        "MASE": 1.0263959296342957
+      },
+      "Co": {
+        "n_test": 301,
+        "MAE": 60.937949292031426,
+        "RMSE": 76.79030159843504,
+        "SMAPE": 18.265363309236285,
+        "MSLE": 0.055144473659445886,
+        "MASE": 0.869690552675851
+      },
+      "Cu": {
+        "n_test": 374,
+        "MAE": 78.18624006850132,
+        "RMSE": 91.10813615873391,
+        "SMAPE": 24.9286588356733,
+        "MSLE": 0.08887514857439299,
+        "MASE": 1.164202347768647
+      },
+      "Dy": {
+        "n_test": 43,
+        "MAE": 40.083115580420014,
+        "RMSE": 55.52410827643094,
+        "SMAPE": 12.368599584958929,
+        "MSLE": 0.03511909262666671,
+        "MASE": 0.5797138397005626
+      },
+      "Er": {
+        "n_test": 40,
+        "MAE": 59.6073847345393,
+        "RMSE": 71.59052364203681,
+        "SMAPE": 16.25855024410507,
+        "MSLE": 0.046208103009223137,
+        "MASE": 0.8632138012184186
+      },
+      "Eu": {
+        "n_test": 90,
+        "MAE": 50.868845188823364,
+        "RMSE": 70.5616704297076,
+        "SMAPE": 13.370503836147234,
+        "MSLE": 0.03857532130424294,
+        "MASE": 0.7360215009104775
+      },
+      "Fe": {
+        "n_test": 58,
+        "MAE": 56.85753496796111,
+        "RMSE": 67.83133604219286,
+        "SMAPE": 17.503467426753,
+        "MSLE": 0.04856594053568635,
+        "MASE": 0.8199504159631311
+      },
+      "Gd": {
+        "n_test": 55,
+        "MAE": 34.734287635233855,
+        "RMSE": 47.42634501387946,
+        "SMAPE": 9.507782458912432,
+        "MSLE": 0.018695977959815556,
+        "MASE": 0.5022161364279468
+      },
+      "In": {
+        "n_test": 55,
+        "MAE": 44.21951356714219,
+        "RMSE": 67.35813702431284,
+        "SMAPE": 11.88431326311283,
+        "MSLE": 0.035327802525553634,
+        "MASE": 0.6366428477785906
+      },
+      "La": {
+        "n_test": 64,
+        "MAE": 38.473147518925174,
+        "RMSE": 52.45549837690745,
+        "SMAPE": 9.961686450694554,
+        "MSLE": 0.02124588222284767,
+        "MASE": 0.5565808062144796
+      },
+      "Mg": {
+        "n_test": 63,
+        "MAE": 88.78698688255152,
+        "RMSE": 106.03164582815819,
+        "SMAPE": 23.102581019690053,
+        "MSLE": 0.1017247799554482,
+        "MASE": 1.2920472865283361
+      },
+      "Mn": {
+        "n_test": 169,
+        "MAE": 59.88637556452604,
+        "RMSE": 73.73786301471173,
+        "SMAPE": 17.393834433493176,
+        "MSLE": 0.05301001310980969,
+        "MASE": 0.861994350992687
+      },
+      "Nd": {
+        "n_test": 38,
+        "MAE": 45.87316046350567,
+        "RMSE": 60.927520074954195,
+        "SMAPE": 12.601713290693816,
+        "MSLE": 0.030476897045989635,
+        "MASE": 0.6622371756505996
+      },
+      "Ni": {
+        "n_test": 144,
+        "MAE": 72.5320307236907,
+        "RMSE": 84.41207440625865,
+        "SMAPE": 22.699612230789405,
+        "MSLE": 0.07207587808195647,
+        "MASE": 1.03990545617845
+      },
+      "Pr": {
+        "n_test": 33,
+        "MAE": 47.041913178911145,
+        "RMSE": 63.1384192805184,
+        "SMAPE": 12.902387089612274,
+        "MSLE": 0.036923471983850084,
+        "MASE": 0.6811905881427943
+      },
+      "Sm": {
+        "n_test": 42,
+        "MAE": 38.25150321322429,
+        "RMSE": 56.16839569714811,
+        "SMAPE": 11.656188402226277,
+        "MSLE": 0.04353462259777082,
+        "MASE": 0.5538605454944977
+      },
+      "Tb": {
+        "n_test": 68,
+        "MAE": 52.05408300392419,
+        "RMSE": 65.11827004468185,
+        "SMAPE": 12.962540815790236,
+        "MSLE": 0.02838038946460349,
+        "MASE": 0.7568925048653913
+      },
+      "V": {
+        "n_test": 26,
+        "MAE": 63.2604506682632,
+        "RMSE": 80.67791808921116,
+        "SMAPE": 17.169210812061575,
+        "MSLE": 0.0518309798784654,
+        "MASE": 0.9145877453987719
+      },
+      "Y": {
+        "n_test": 36,
+        "MAE": 52.48838976410733,
+        "RMSE": 64.93344845079856,
+        "SMAPE": 14.640106275502418,
+        "MSLE": 0.030744057415651185,
+        "MASE": 0.7596209482249081
+      },
+      "Zn": {
+        "n_test": 512,
+        "MAE": 51.66352008151215,
+        "RMSE": 64.63560614942244,
+        "SMAPE": 14.882231552558917,
+        "MSLE": 0.03786817807346458,
+        "MASE": 0.7184649847909793
+      },
+      "other_rare_metals": {
+        "n_test": 404,
+        "MAE": 57.04144457730281,
+        "RMSE": 75.41426402740036,
+        "SMAPE": 15.721458979102238,
+        "MSLE": 0.05674911042599072,
+        "MASE": 0.8320190221006907
+      }
+    },
+    "pooled_leave_one_metal_out": {
+      "n_total": 3132,
+      "pooled_MAE": 59.07990080607731,
+      "pooled_RMSE": 75.38062657915955,
+      "pooled_R2": 0.25395478901325885,
+      "pooled_SMAPE": 17.248324516496023,
+      "pooled_MSLE": 0.05504495871345886,
+      "pooled_MASE": 0.852947761093921
+    }
+  },
+  "water_label": {
+    "task": "water_label",
+    "metal_fold_sizes": {
+      "Zn": 218,
+      "Cd": 126,
+      "Cu": 116,
+      "Ni": 57,
+      "Co": 76,
+      "Zr": 63,
+      "Ag": 43,
+      "In": 25,
+      "Mn": 41
+    },
+    "per_metal_held_out_performance": {
+      "Ag": {
+        "n_test": 43,
+        "accuracy": 0.3953488372093023,
+        "balanced_accuracy": 0.228125,
+        "macro_f1": 0.20620689655172414,
+        "matthews_corrcoef": -0.08108947838387696
+      },
+      "Cd": {
+        "n_test": 126,
+        "accuracy": 0.626984126984127,
+        "balanced_accuracy": 0.3800745650372825,
+        "macro_f1": 0.38901960784313727,
+        "matthews_corrcoef": 0.25201565964245914
+      },
+      "Co": {
+        "n_test": 76,
+        "accuracy": 0.5131578947368421,
+        "balanced_accuracy": 0.4535040431266847,
+        "macro_f1": 0.3609195402298851,
+        "matthews_corrcoef": 0.22133402334182792
+      },
+      "Cu": {
+        "n_test": 116,
+        "accuracy": 0.46551724137931033,
+        "balanced_accuracy": 0.33860391327340034,
+        "macro_f1": 0.29899538866930175,
+        "matthews_corrcoef": 0.16408703427883822
+      },
+      "In": {
+        "n_test": 25,
+        "accuracy": 0.48,
+        "balanced_accuracy": 0.4362745098039215,
+        "macro_f1": 0.33285714285714285,
+        "matthews_corrcoef": 0.2882091534442171
+      },
+      "Mn": {
+        "n_test": 41,
+        "accuracy": 0.3902439024390244,
+        "balanced_accuracy": 0.26785714285714285,
+        "macro_f1": 0.291025641025641,
+        "matthews_corrcoef": -0.028549795523018166
+      },
+      "Ni": {
+        "n_test": 57,
+        "accuracy": 0.5964912280701754,
+        "balanced_accuracy": 0.4888392857142857,
+        "macro_f1": 0.5292467948717948,
+        "matthews_corrcoef": 0.29807107256803483
+      },
+      "Zn": {
+        "n_test": 218,
+        "accuracy": 0.38073394495412843,
+        "balanced_accuracy": 0.26816116690578673,
+        "macro_f1": 0.2693084693084693,
+        "matthews_corrcoef": 0.058511867895082253
+      },
+      "Zr": {
+        "n_test": 63,
+        "accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.38949275362318836,
+        "macro_f1": 0.33418367346938777,
+        "matthews_corrcoef": 0.2639208491734623
+      },
+      "other_rare_metals": {
+        "n_test": 327,
+        "accuracy": 0.4801223241590214,
+        "balanced_accuracy": 0.3520242773460497,
+        "macro_f1": 0.3563773785376219,
+        "matthews_corrcoef": 0.14900424155530728
+      }
+    },
+    "pooled_leave_one_metal_out": {
+      "n_total": 1092,
+      "pooled_accuracy": 0.4908424908424908,
+      "pooled_matthews_corrcoef": 0.13795656259123554,
+      "pooled_balanced_accuracy": 0.33477126289325326,
+      "pooled_macro_f1": 0.3410347320617582
+    }
+  },
+  "acid_label": {
+    "task": "acid_label",
+    "metal_fold_sizes": {
+      "Zn": 218,
+      "Cd": 126,
+      "Cu": 116,
+      "Ni": 57,
+      "Co": 76,
+      "Zr": 63,
+      "Ag": 43,
+      "In": 25,
+      "Mn": 41
+    },
+    "per_metal_held_out_performance": {
+      "Ag": {
+        "n_test": 43,
+        "accuracy": 1.0,
+        "roc_auc": null,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Cd": {
+        "n_test": 126,
+        "accuracy": 0.9682539682539683,
+        "roc_auc": 0.9723360655737705,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Co": {
+        "n_test": 76,
+        "accuracy": 0.9868421052631579,
+        "roc_auc": 1.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Cu": {
+        "n_test": 116,
+        "accuracy": 0.9396551724137931,
+        "roc_auc": 0.8453473132372215,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "In": {
+        "n_test": 25,
+        "accuracy": 0.92,
+        "roc_auc": 0.9583333333333334,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 0.9583333333333334,
+        "matthews_corrcoef": -0.041666666666666664
+      },
+      "Mn": {
+        "n_test": 41,
+        "accuracy": 1.0,
+        "roc_auc": null,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Ni": {
+        "n_test": 57,
+        "accuracy": 0.9649122807017544,
+        "roc_auc": 0.6545454545454545,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Zn": {
+        "n_test": 218,
+        "accuracy": 0.9311926605504587,
+        "roc_auc": 0.5244741100323624,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 0.9854368932038835,
+        "matthews_corrcoef": -0.028510078312145023
+      },
+      "Zr": {
+        "n_test": 63,
+        "accuracy": 0.6666666666666666,
+        "roc_auc": 0.6356548856548856,
+        "f1": 0.4,
+        "precision": 0.7777777777777778,
+        "recall_sensitivity": 0.2692307692307692,
+        "specificity": 0.9459459459459459,
+        "matthews_corrcoef": 0.3027364227332774
+      },
+      "other_rare_metals": {
+        "n_test": 327,
+        "accuracy": 0.8899082568807339,
+        "roc_auc": 0.6753913894324853,
+        "f1": 0.14285714285714285,
+        "precision": 0.42857142857142855,
+        "recall_sensitivity": 0.08571428571428572,
+        "specificity": 0.9863013698630136,
+        "matthews_corrcoef": 0.15382550774348588
+      }
+    },
+    "pooled_leave_one_metal_out": {
+      "n_total": 1092,
+      "pooled_accuracy": 0.9194139194139194,
+      "pooled_matthews_corrcoef": 0.2104625803354637,
+      "pooled_roc_auc": 0.7275047537124231,
+      "pooled_f1": 0.18518518518518517,
+      "pooled_precision": 0.5,
+      "pooled_recall_sensitivity": 0.11363636363636363,
+      "pooled_specificity": 0.9900398406374502
+    }
+  },
+  "base_label": {
+    "task": "base_label",
+    "metal_fold_sizes": {
+      "Zn": 218,
+      "Cd": 126,
+      "Cu": 116,
+      "Ni": 57,
+      "Co": 76,
+      "Zr": 63,
+      "Ag": 43,
+      "In": 25,
+      "Mn": 41
+    },
+    "per_metal_held_out_performance": {
+      "Ag": {
+        "n_test": 43,
+        "accuracy": 1.0,
+        "roc_auc": null,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Cd": {
+        "n_test": 126,
+        "accuracy": 0.9761904761904762,
+        "roc_auc": 0.9528688524590163,
+        "f1": 0.4,
+        "precision": 1.0,
+        "recall_sensitivity": 0.25,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.4939635614091387
+      },
+      "Co": {
+        "n_test": 76,
+        "accuracy": 0.9473684210526315,
+        "roc_auc": 0.9722222222222222,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Cu": {
+        "n_test": 116,
+        "accuracy": 0.9568965517241379,
+        "roc_auc": 0.8416666666666667,
+        "f1": 0.2857142857142857,
+        "precision": 1.0,
+        "recall_sensitivity": 0.16666666666666666,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.3992747047523453
+      },
+      "In": {
+        "n_test": 25,
+        "accuracy": 0.96,
+        "roc_auc": null,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 0.96,
+        "matthews_corrcoef": 0.0
+      },
+      "Mn": {
+        "n_test": 41,
+        "accuracy": 1.0,
+        "roc_auc": null,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Ni": {
+        "n_test": 57,
+        "accuracy": 0.9649122807017544,
+        "roc_auc": 0.867283950617284,
+        "f1": 0.5,
+        "precision": 1.0,
+        "recall_sensitivity": 0.3333333333333333,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.5669467095138409
+      },
+      "Zn": {
+        "n_test": 218,
+        "accuracy": 0.908256880733945,
+        "roc_auc": 0.4165568730786122,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 0.9565217391304348,
+        "matthews_corrcoef": -0.04783648732349399
+      },
+      "Zr": {
+        "n_test": 63,
+        "accuracy": 0.8095238095238095,
+        "roc_auc": 0.784965034965035,
+        "f1": 0.4,
+        "precision": 0.4444444444444444,
+        "recall_sensitivity": 0.36363636363636365,
+        "specificity": 0.9038461538461539,
+        "matthews_corrcoef": 0.29018521534954056
+      },
+      "other_rare_metals": {
+        "n_test": 327,
+        "accuracy": 0.9296636085626911,
+        "roc_auc": 0.589387871853547,
+        "f1": 0.08,
+        "precision": 0.5,
+        "recall_sensitivity": 0.043478260869565216,
+        "specificity": 0.9967105263157895,
+        "matthews_corrcoef": 0.13181017352520877
+      }
+    },
+    "pooled_leave_one_metal_out": {
+      "n_total": 1092,
+      "pooled_accuracy": 0.9358974358974359,
+      "pooled_matthews_corrcoef": 0.17914821296716105,
+      "pooled_roc_auc": 0.6671233949264016,
+      "pooled_f1": 0.18604651162790697,
+      "pooled_precision": 0.3333333333333333,
+      "pooled_recall_sensitivity": 0.12903225806451613,
+      "pooled_specificity": 0.9844660194174757
+    }
+  },
+  "boiling_label": {
+    "task": "boiling_label",
+    "metal_fold_sizes": {
+      "Zn": 218,
+      "Cd": 126,
+      "Cu": 116,
+      "Ni": 57,
+      "Co": 76,
+      "Zr": 63,
+      "Ag": 43,
+      "In": 25,
+      "Mn": 41
+    },
+    "per_metal_held_out_performance": {
+      "Ag": {
+        "n_test": 43,
+        "accuracy": 1.0,
+        "roc_auc": null,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Cd": {
+        "n_test": 126,
+        "accuracy": 0.9841269841269841,
+        "roc_auc": 0.5680000000000001,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 0.992,
+        "matthews_corrcoef": -0.008
+      },
+      "Co": {
+        "n_test": 76,
+        "accuracy": 0.9473684210526315,
+        "roc_auc": 0.72,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 0.96,
+        "matthews_corrcoef": -0.023408229439226113
+      },
+      "Cu": {
+        "n_test": 116,
+        "accuracy": 0.9310344827586207,
+        "roc_auc": 0.5989583333333334,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "In": {
+        "n_test": 25,
+        "accuracy": 0.88,
+        "roc_auc": 0.6893939393939393,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Mn": {
+        "n_test": 41,
+        "accuracy": 0.9512195121951219,
+        "roc_auc": 0.7435897435897436,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Ni": {
+        "n_test": 57,
+        "accuracy": 0.8245614035087719,
+        "roc_auc": 0.3414893617021277,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "Zn": {
+        "n_test": 218,
+        "accuracy": 0.9311926605504587,
+        "roc_auc": 0.41250000000000003,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 0.9759615384615384,
+        "matthews_corrcoef": -0.033594140402923536
+      },
+      "Zr": {
+        "n_test": 63,
+        "accuracy": 0.873015873015873,
+        "roc_auc": 0.7113636363636364,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 1.0,
+        "matthews_corrcoef": 0.0
+      },
+      "other_rare_metals": {
+        "n_test": 327,
+        "accuracy": 0.9204892966360856,
+        "roc_auc": 0.6215675057208239,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall_sensitivity": 0.0,
+        "specificity": 0.9901315789473685,
+        "matthews_corrcoef": -0.026467641798584317
+      }
+    },
+    "pooled_leave_one_metal_out": {
+      "n_total": 1092,
+      "pooled_accuracy": 0.9285714285714286,
+      "pooled_matthews_corrcoef": -0.026734805732543766,
+      "pooled_roc_auc": 0.5262271841219209,
+      "pooled_f1": 0.0,
+      "pooled_precision": 0.0,
+      "pooled_recall_sensitivity": 0.0,
+      "pooled_specificity": 0.9883040935672515
+    }
+  }
+}
