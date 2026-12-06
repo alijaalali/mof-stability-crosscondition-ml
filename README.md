@@ -37,8 +37,18 @@ redistributed here) and how to lay it out under `data/raw/`.
 7. `07_leave_one_metal_out.py` -- extrapolation test holding out one metal
    at a time, with metal identity derived exactly from the metal-center
    nuclear-charge descriptor (not approximated).
-8. `08_generate_figures.py` -- produces every figure in the manuscript and
-   its Supporting Information from the processed result files above.
+8. `08_generate_figures.py` -- produces the core benchmark, cluster-bootstrap,
+   cross-condition-transfer, feature-importance/hyperparameter, and
+   harmonization-summary figures from the processed result files above.
+9. `09_additional_analyses.py` -- three further analyses built from the
+   outputs of steps 1-7: a Gini-coefficient/Lorenz-curve quantification of
+   training-set source concentration, a confusion matrix for the water-
+   stability task, and a periodic-table-class (lanthanide vs. transition
+   metal) comparison of leave-one-metal-out performance with a Mann-Whitney
+   test.
+10. `10_additional_figures.py` -- produces the Lorenz-curve, effect-size,
+    metal-group-comparison, confusion-matrix, and training-cost-vs-
+    performance figures from step 9's output.
 
 ## Data
 
