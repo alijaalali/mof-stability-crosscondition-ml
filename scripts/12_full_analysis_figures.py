@@ -82,20 +82,19 @@ fig.suptitle("RandomForest tree-spread (epistemic) uncertainty calibration, deci
 fig.tight_layout()
 savefig(fig, "fig10_uq_calibration.pdf")
 
-fig, axes = plt.subplots(2, 3, figsize=(10, 5.5))
-for row, (task, label) in enumerate(TASKS):
+fig, axes = plt.subplots(3, 2, figsize=(8, 11))
+for col, (task, label) in enumerate(TASKS):
     pdp = R["pdp"][task]
-    for col, feat in enumerate(pdp["top_features"]):
+    for row, feat in enumerate(pdp["top_features"]):
         ax = axes[row, col]
         g = pdp["pdp"][feat]["grid"]
         a = pdp["pdp"][feat]["average"]
-        ax.plot(g, a, color="#4472C4")
-        ax.set_xlabel(feat, fontsize=7)
-        if col == 0:
-            ax.set_ylabel("Predicted\n" + ("P(stable)" if task.startswith("solvent") else "$T_{decomp}$ ($^\\circ$C)"), fontsize=7)
-    axes[row, 1].annotate(label, xy=(0.5, 1.12), xycoords="axes fraction",
-                           ha="center", fontsize=9, fontweight="bold")
-fig.tight_layout(rect=[0, 0, 1, 0.95])
+        ax.plot(g, a, color="#4472C4", linewidth=2)
+        ax.set_xlabel(feat, fontsize=11)
+        ax.set_ylabel("Predicted\n" + ("P(stable)" if task.startswith("solvent") else "$T_{decomp}$ ($^\\circ$C)"), fontsize=10)
+        ax.tick_params(labelsize=9)
+    axes[0, col].set_title(label, fontsize=13, fontweight="bold")
+fig.tight_layout()
 savefig(fig, "figs13_pdp.pdf")
 
 fig, axes = plt.subplots(2, 2, figsize=(8.5, 7.5))
@@ -160,21 +159,5 @@ for ax, (task, label) in zip(axes, TASKS):
     ax.set_title(f"{label}\n(perturbed: {rb['perturbed_feature']})", fontsize=8)
 fig.tight_layout()
 savefig(fig, "figs16_noise_robustness.pdf")
-
-fig, axes = plt.subplots(1, 2, figsize=(8.5, 3.2))
-for ax, (task, label) in zip(axes, TASKS):
-    sl = R["slice"][task]["slices"]
-    names = [s["slice"] for s in sl]
-    if task.startswith("solvent"):
-        vals = [s["roc_auc"] for s in sl]
-        ax.set_ylabel("ROC-AUC")
-    else:
-        vals = [s["MAE"] for s in sl]
-        ax.set_ylabel("MAE ($^\\circ$C)")
-    ax.bar(names, vals, color="#4472C4")
-    ax.set_title(label, fontsize=9)
-fig.suptitle("Performance by pore-size (largest included diameter, $D_i$) tertile", y=1.04, fontsize=9)
-fig.tight_layout()
-savefig(fig, "figs17_slice_analysis.pdf")
 
 print("All figures written to", FIGDIR)

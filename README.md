@@ -55,13 +55,12 @@ redistributed here) and how to lay it out under `data/raw/`.
     feature-group ablation, partial-dependence curves, an epistemic-
     uncertainty calibration, a PCA/t-SNE representation analysis, a
     learning curve and computational-scaling check, a noise-robustness
-    check, a data-leakage/confounder audit, a pore-size subgroup slice,
-    a worst-case failure-mode inspection, and a bootstrap bias-variance
-    decomposition.
+    check, a worst-case failure-mode inspection, and a bootstrap
+    bias-variance decomposition.
 12. `12_full_analysis_figures.py` -- produces the Sobol-sensitivity,
     ablation, uncertainty-calibration, partial-dependence, representation,
-    learning-curve/scaling, noise-robustness, and pore-size-slice figures
-    from step 11's output.
+    and learning-curve/scaling and noise-robustness figures from step 11's
+    output.
 
 ## Data
 

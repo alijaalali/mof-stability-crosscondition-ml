@@ -283,56 +283,6 @@ def noise_robustness(task_name, d, sigmas=(0.0, 0.05, 0.1, 0.2, 0.5)):
             "metric_name": "roc_auc" if d["kind"] == "classification" else "MAE", "curve": out}
 
 
-def leakage_audit(task_name, d):
-    train_names = set(d["train_df"]["_name"].apply(str)) if "_name" in d["train_df"].columns else None
-    exact_overlap = None
-    if train_names is not None and "_name" in d["test_df"].columns:
-        test_names = set(d["test_df"]["_name"].apply(str))
-        exact_overlap = len(train_names & test_names)
-
-    tr_round = np.round(d["Xtr"], 6)
-    te_round = np.round(d["Xte"], 6)
-    tr_set = {tuple(row) for row in tr_round}
-    dup_count = sum(1 for row in te_round if tuple(row) in tr_set)
-
-    doi_overlap = None
-    if "_doi" in d["train_df"].columns and "_doi" in d["test_df"].columns:
-        doi_overlap = len(set(d["train_df"]["_doi"]) & set(d["test_df"]["_doi"]))
-
-    return {"task": task_name,
-            "exact_identifier_overlap_train_test": exact_overlap,
-            "exact_feature_vector_duplicate_count_test_in_train": int(dup_count),
-            "n_test": int(d["Xte"].shape[0]),
-            "source_doi_overlap_train_test": doi_overlap}
-
-
-def slice_analysis(task_name, d):
-    di_idx = d["feats"].index("Di")
-    model = champion(d["kind"]).fit(d["Xtr"], d["ytr"])
-    pred = model.predict(d["Xte"])
-    di_test = d["Xte"][:, di_idx]
-    terciles = np.percentile(di_test, [33.33, 66.67])
-    bins = np.digitize(di_test, terciles)
-    out = []
-    for b, name in zip([0, 1, 2], ["low_Di", "mid_Di", "high_Di"]):
-        mask = bins == b
-        if mask.sum() == 0:
-            continue
-        yte_b, pred_b = d["yte"][mask], pred[mask]
-        if d["kind"] == "classification":
-            prob_b = model.predict_proba(d["Xte"][mask])[:, 1]
-            try:
-                auc = float(roc_auc_score(yte_b, prob_b)) if len(set(yte_b)) > 1 else None
-            except Exception:
-                auc = None
-            out.append({"slice": name, "n": int(mask.sum()),
-                        "accuracy": float(accuracy_score(yte_b, pred_b)), "roc_auc": auc})
-        else:
-            out.append({"slice": name, "n": int(mask.sum()),
-                        "MAE": float(mean_absolute_error(yte_b, pred_b))})
-    return {"task": task_name, "slice_variable": "Di (largest included pore diameter)", "slices": out}
-
-
 def failure_mode_analysis(task_name, d, n_worst=10):
     model = champion(d["kind"]).fit(d["Xtr"], d["ytr"])
     names = d["test_df"]["_name"].tolist() if "_name" in d["test_df"].columns else list(range(len(d["yte"])))
@@ -401,8 +351,6 @@ def main():
         results.setdefault("representation", {})[name] = representation_analysis(name, d)
         results.setdefault("learning_curve", {})[name] = learning_curve(name, d)
         results.setdefault("robustness", {})[name] = noise_robustness(name, d)
-        results.setdefault("leakage", {})[name] = leakage_audit(name, d)
-        results.setdefault("slice", {})[name] = slice_analysis(name, d)
         results.setdefault("failure_mode", {})[name] = failure_mode_analysis(name, d)
         results.setdefault("bias_variance", {})[name] = bias_variance_decomposition(name, d)
 

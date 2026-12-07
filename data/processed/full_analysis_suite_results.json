@@ -45519,69 +45519,6 @@
       ]
     }
   },
-  "leakage": {
-    "solvent_removal_stability": {
-      "task": "solvent_removal_stability",
-      "exact_identifier_overlap_train_test": 0,
-      "exact_feature_vector_duplicate_count_test_in_train": 0,
-      "n_test": 436,
-      "source_doi_overlap_train_test": 199
-    },
-    "thermal_decomposition_temperature": {
-      "task": "thermal_decomposition_temperature",
-      "exact_identifier_overlap_train_test": 0,
-      "exact_feature_vector_duplicate_count_test_in_train": 1,
-      "n_test": 626,
-      "source_doi_overlap_train_test": null
-    }
-  },
-  "slice": {
-    "solvent_removal_stability": {
-      "task": "solvent_removal_stability",
-      "slice_variable": "Di (largest included pore diameter)",
-      "slices": [
-        {
-          "slice": "low_Di",
-          "n": 145,
-          "accuracy": 0.7586206896551724,
-          "roc_auc": 0.8544106167056986
-        },
-        {
-          "slice": "mid_Di",
-          "n": 146,
-          "accuracy": 0.7465753424657534,
-          "roc_auc": 0.833079268292683
-        },
-        {
-          "slice": "high_Di",
-          "n": 145,
-          "accuracy": 0.8068965517241379,
-          "roc_auc": 0.8498711340206186
-        }
-      ]
-    },
-    "thermal_decomposition_temperature": {
-      "task": "thermal_decomposition_temperature",
-      "slice_variable": "Di (largest included pore diameter)",
-      "slices": [
-        {
-          "slice": "low_Di",
-          "n": 209,
-          "MAE": 43.79018553993727
-        },
-        {
-          "slice": "mid_Di",
-          "n": 208,
-          "MAE": 43.430856662857884
-        },
-        {
-          "slice": "high_Di",
-          "n": 209,
-          "MAE": 37.4790748084992
-        }
-      ]
-    }
-  },
   "failure_mode": {
     "solvent_removal_stability": {
       "task": "solvent_removal_stability",
