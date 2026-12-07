@@ -49,6 +49,19 @@ redistributed here) and how to lay it out under `data/raw/`.
 10. `10_additional_figures.py` -- produces the Lorenz-curve, effect-size,
     metal-group-comparison, confusion-matrix, and training-cost-vs-
     performance figures from step 9's output.
+11. `11_full_analysis_suite.py` -- on the two source-DOI-bearing tasks
+    (solvent-removal, thermal decomposition): a local-perturbation and
+    Saltelli-sampled Sobol sensitivity analysis, a chemistry-vs-geometry
+    feature-group ablation, partial-dependence curves, an epistemic-
+    uncertainty calibration, a PCA/t-SNE representation analysis, a
+    learning curve and computational-scaling check, a noise-robustness
+    check, a data-leakage/confounder audit, a pore-size subgroup slice,
+    a worst-case failure-mode inspection, and a bootstrap bias-variance
+    decomposition.
+12. `12_full_analysis_figures.py` -- produces the Sobol-sensitivity,
+    ablation, uncertainty-calibration, partial-dependence, representation,
+    learning-curve/scaling, noise-robustness, and pore-size-slice figures
+    from step 11's output.
 
 ## Data
 
@@ -57,9 +70,10 @@ feature table, overlap tables, and every benchmark/bootstrap/transfer/
 sensitivity/extrapolation result file), already included here so figures
 can be regenerated without rerunning the full pipeline. `data/sources.md`
 documents the raw third-party inputs needed to rerun steps 1-7 from
-scratch.
+scratch. Rendered figure files are not distributed in this repository;
+run the `*_figures.py` scripts to regenerate them locally.
 
 ## Requirements
 
 Python 3.11; scikit-learn, xgboost, lightgbm, pandas, numpy, scipy,
-matplotlib.
+matplotlib, SALib.
