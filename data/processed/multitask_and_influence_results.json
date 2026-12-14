@@ -1,0 +1,52 @@
+{
+  "multitask_ablation": {
+    "acc_st": {
+      "mean": 0.8032188841201716,
+      "std": 0.03192380154905779
+    },
+    "auc_st": {
+      "mean": 0.8404442189105547,
+      "std": 0.024697674659944543
+    },
+    "mae_st": {
+      "mean": 47.27750058041023,
+      "std": 2.1317486226106555
+    },
+    "r2_st": {
+      "mean": 0.40188461321656443,
+      "std": 0.041347088213930884
+    },
+    "acc_mt": {
+      "mean": 0.8008583690987123,
+      "std": 0.030721940202872583
+    },
+    "auc_mt": {
+      "mean": 0.8389377077611402,
+      "std": 0.028206712956541855
+    },
+    "mae_mt": {
+      "mean": 47.2791364917294,
+      "std": 2.175965241035563
+    },
+    "r2_mt": {
+      "mean": 0.4034870546638601,
+      "std": 0.0413318990231377
+    }
+  },
+  "influence_cleaning": {
+    "n_total": 3132,
+    "n_flagged_top1pct": 32,
+    "n_flagged_in_training_fold": 26,
+    "mae_with_flagged": 43.56731400761716,
+    "r2_with_flagged": 0.5329011589107111,
+    "mae_without_flagged": 43.85444611685171,
+    "r2_without_flagged": 0.5171924467056903,
+    "top5_flagged_mof_names": [
+      "MACKAE",
+      "WAPSUE",
+      "EPOXAJ",
+      "GAGSUF",
+      "YOZBAS"
+    ]
+  }
+}

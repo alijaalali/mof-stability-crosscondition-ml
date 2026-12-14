@@ -61,6 +61,11 @@ redistributed here) and how to lay it out under `data/raw/`.
     ablation, uncertainty-calibration, partial-dependence, representation,
     and learning-curve/scaling and noise-robustness figures from step 11's
     output.
+13. `13_multitask_and_influence.py` -- on the solvent-removal/thermal-
+    decomposition overlap: trains a joint multi-output model against the
+    two single-task baselines from step 3, and runs a Cook's-distance
+    influence-cleaning check on the thermal-decomposition task, refitting
+    with the most influential training rows removed.
 
 ## Data
 
