@@ -139,7 +139,7 @@
         "spearman_rho": -0.2943241394311079,
         "spearman_p": 0.0044018859125081865
       },
-      "caveat": "n=92 -- same small-n honesty standard as paper 19's GaN result; treat as suggestive only"
+      "caveat": "n=92 -- small sample size relative to the number of pairwise comparisons; treat as suggestive only"
     }
   },
   "model_based_transfer": {

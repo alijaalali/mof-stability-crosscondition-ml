@@ -138,7 +138,7 @@ def run_part_a(solvent, thermal, water):
         "solvent_vs_thermal": label_correlation_binary_vs_continuous(sl3, td3, "solvent", "thermal"),
         "solvent_vs_water": label_correlation_binary_vs_continuous(sl3, wl3, "solvent", "water"),
         "thermal_vs_water": label_correlation_ordinal_vs_continuous(wl3, td3, "water", "thermal"),
-        "caveat": "n=92 -- same small-n honesty standard as paper 19's GaN result; treat as suggestive only",
+        "caveat": "n=92 -- small sample size relative to the number of pairwise comparisons; treat as suggestive only",
     }
     return out
 
