@@ -66,6 +66,7 @@ redistributed here) and how to lay it out under `data/raw/`.
     two single-task baselines from step 3, and runs a Cook's-distance
     influence-cleaning check on the thermal-decomposition task, refitting
     with the most influential training rows removed.
+14. `14_schematic_figure.py` -- produces the study-design overview figure.
 
 ## Data
 
