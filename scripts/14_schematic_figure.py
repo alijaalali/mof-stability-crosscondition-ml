@@ -17,7 +17,11 @@ RED = "#c53030"
 GOLD = "#b7791f"
 ARROW_COLOR = "#1a202c"
 
-PAD = 0.18
+# Box pad inflation (boxstyle "pad=0.25") adds 0.25 of visible margin on every
+# side of a box beyond its nominal (x, y, w, h) rectangle. Two side-by-side
+# boxes therefore need a NOMINAL x-gap of at least 2*0.25 = 0.5 before any
+# visible gap exists between their rendered edges; 0.9 (3-across rows) and
+# 1.1 (2-across rows) below leave a comfortable ~0.4-0.6 visible gap.
 
 
 def box(xy, w, h, text, fc, ec="black", fontsize=16, fontweight="bold",
@@ -43,15 +47,16 @@ def arrow(p0, p1, color=ARROW_COLOR, lw=3.2, connectionstyle="arc3,rad=0.0"):
 # ---- Row 1: three independently released source datasets ----
 y1 = 13.9
 h1 = 1.5
-_, _, w1, hh1, cx1, cy1 = box((0.2, y1), 4.9, h1,
+W3, G3 = 4.5, 0.9
+_, _, w1, hh1, cx1, cy1 = box((0.3, y1), W3, h1,
     "Solvent-removal stability\n(Nandy et al. 2022)\n2,179 MOFs, 1,174 sources",
-    BLUE, fontsize=15.5)
-_, _, w2, hh2, cx2, cy2 = box((5.55, y1), 4.9, h1,
+    BLUE, fontsize=15)
+_, _, w2, hh2, cx2, cy2 = box((0.3 + W3 + G3, y1), W3, h1,
     "Thermal decomposition\n(Nandy et al. 2022)\n3,132 MOFs, 1,885 sources",
-    BLUE, fontsize=15.5)
-_, _, w3, hh3, cx3, cy3 = box((10.9, y1), 4.9, h1,
+    BLUE, fontsize=15)
+_, _, w3, hh3, cx3, cy3 = box((0.3 + 2 * (W3 + G3), y1), W3, h1,
     "Water/acid/base/boiling\n(Terrones et al. 2024)\n1,092 MOFs",
-    BLUE, fontsize=15.5)
+    BLUE, fontsize=15)
 
 # ---- Row 2: harmonization ----
 y2 = 11.55
@@ -67,12 +72,13 @@ arrow((cx3, cy3 - h1 / 2), (cx4 + 1.6, cy4 + h2b / 2), connectionstyle="arc3,rad
 # ---- Row 3: two parallel analysis tracks ----
 y3 = 9.2
 h3b = 1.6
-_, _, w5, h5, cx5, cy5 = box((0.3, y3), 7.4, h3b,
+W2, G2 = 7.15, 1.1
+_, _, w5, h5, cx5, cy5 = box((0.3, y3), W2, h3b,
     "13 classifier + 14 regressor families\nbenchmarked per task, with a\nsource-level cluster bootstrap",
-    GRAY2, fontsize=15.5)
-_, _, w6, h6, cx6, cy6 = box((8.3, y3), 7.4, h3b,
+    GRAY2, fontsize=15)
+_, _, w6, h6, cx6, cy6 = box((0.3 + W2 + G2, y3), W2, h3b,
     "Cross-condition transfer test\n+ leave-one-metal-out\nextrapolation",
-    GRAY2, fontsize=15.5)
+    GRAY2, fontsize=15)
 
 arrow((cx4 - 1.0, cy4 - h2b / 2), (cx5, cy5 + h3b / 2), connectionstyle="arc3,rad=0.1")
 arrow((cx4 + 1.0, cy4 - h2b / 2), (cx6, cy6 + h3b / 2), connectionstyle="arc3,rad=-0.1")
@@ -80,12 +86,12 @@ arrow((cx4 + 1.0, cy4 - h2b / 2), (cx6, cy6 + h3b / 2), connectionstyle="arc3,ra
 # ---- Row 4: results of each track ----
 y4 = 6.85
 h4b = 1.6
-_, _, w7, h7, cx7, cy7 = box((0.3, y4), 7.4, h4b,
+_, _, w7, h7, cx7, cy7 = box((0.3, y4), W2, h4b,
     "Matches or beats published\nsingle-model baselines; training-set\nsource concentration Gini 0.28–0.35",
-    GREEN, fontsize=14.5)
-_, _, w8, h8, cx8, cy8 = box((8.3, y4), 7.4, h4b,
+    GREEN, fontsize=14)
+_, _, w8, h8, cx8, cy8 = box((0.3 + W2 + G2, y4), W2, h4b,
     "Conditions ≈ statistically independent;\nlanthanide vs.\\ transition-metal class\npredicts extrapolation success ($p<0.05$)",
-    RED, fontsize=14.5)
+    RED, fontsize=14)
 
 arrow((cx5, cy5 - h3b / 2), (cx7, cy7 + h4b / 2))
 arrow((cx6, cy6 - h3b / 2), (cx8, cy8 + h4b / 2))
@@ -103,15 +109,15 @@ arrow((cx8, cy8 - h4b / 2), (cx9 + 1.8, cy9 + h5b / 2), connectionstyle="arc3,ra
 # ---- Bottom row: three corroborating-robustness-check boxes ----
 y6 = 0.3
 h6b = 1.9
-_, _, w10, h10, cx10, cy10 = box((0.2, y6), 4.9, h6b,
+_, _, w10, h10, cx10, cy10 = box((0.3, y6), W3, h6b,
     "Multi-task training finds\nno exploitable cross-condition\nsignal to share",
-    DARKBLUE, fontsize=14)
-_, _, w11, h11, cx11, cy11 = box((5.55, y6), 4.9, h6b,
+    DARKBLUE, fontsize=13.5)
+_, _, w11, h11, cx11, cy11 = box((0.3 + W3 + G3, y6), W3, h6b,
     "Champion model's own\nuncertainty flags likely errors\nat no extra labeling cost",
-    DARKBLUE, fontsize=14)
-_, _, w12, h12, cx12, cy12 = box((10.9, y6), 4.9, h6b,
+    DARKBLUE, fontsize=13.5)
+_, _, w12, h12, cx12, cy12 = box((0.3 + 2 * (W3 + G3), y6), W3, h6b,
     "Removing influential training\npoints does not fix the error\nceiling; it is feature-driven",
-    DARKBLUE, fontsize=14)
+    DARKBLUE, fontsize=13.5)
 
 arrow((cx9 - 2.6, cy9 - h5b / 2), (cx10, cy10 + h6b / 2), connectionstyle="arc3,rad=0.15")
 arrow((cx9, cy9 - h5b / 2), (cx11, cy11 + h6b / 2))
